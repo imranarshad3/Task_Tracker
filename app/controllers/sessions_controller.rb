@@ -10,7 +10,6 @@ class SessionsController < ApplicationController
       redirect_to tasks_path, notice: "Welcome back #{user.name}!"
 
     else
-
       flash.now[:alert] = "Invalid email or password."
       render :new, status: :unprocessable_entity
     end
